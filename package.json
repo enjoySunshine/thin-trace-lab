@@ -1,0 +1,16 @@
+{
+  "name": "thin-trace-lab",
+  "version": "1.0.0",
+  "description": "Drop extra points on a lamp trace",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@turf/clean-coords": "7.5.1",
+    "@turf/clone": "7.5.1",
+    "@turf/helpers": "7.5.1",
+    "@turf/meta": "7.5.1"
+  }
+}
